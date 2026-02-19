@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Password Strength Checker</title>
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>🔐 Password Security Tool</h1>
+
+    <div class="input-box">
+        <input type="password" id="password" placeholder="Enter password" oninput="checkStrength()">
+        <span onclick="togglePassword()">👁️</span>
+    </div>
+
+    <div class="strength-bar">
+        <div id="bar"></div>
+    </div>
+
+    <p id="strengthText"></p>
+
+    <div class="rules">
+        <p id="len">❌ At least 6 characters</p>
+        <p id="upper">❌ Uppercase letter</p>
+        <p id="num">❌ Number</p>
+        <p id="sym">❌ Special character</p>
+    </div>
+
+    <label>Password Length: <span id="lenVal">12</span></label>
+    <input type="range" min="6" max="16" value="12" oninput="updateLength(this.value)">
+
+    <button onclick="generatePassword()">Generate Password</button>
+    <button onclick="copyPassword()">Copy Password</button>
+</div>
+
+<script src="js/script.js"></script>
+</body>
+</html>
